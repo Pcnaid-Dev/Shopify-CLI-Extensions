@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "@luckycatfactory/esbuild-graphql-loader": "^3.6.0",
-    "esbuild": "^0.12.22",
+    "esbuild": "^0.25.0",
     "js-yaml": "^4.1.0"
   }
 }
